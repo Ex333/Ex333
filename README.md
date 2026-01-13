@@ -1,16 +1,32 @@
-## Hi there 👋
+## 👋 Hi, I’m Mateusz!
 
-<!--
-**Ex333/Ex333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 Python-focused developer  
+🚀 Learning Django and backend fundamentals  
+🇵🇱 From Poland | Living in Germany  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies & Tools
+- **Python (basic)**
+- **Django (basic)**
+- **HTML & CSS (basic)**
+- Git & GitHub
+
+---
+
+## 🎯 What I’m focusing on now
+- Learning Python fundamentals deeply  
+- Understanding Django (models, views, URLs)  
+- Backend thinking and clean code basics  
+- Building small practice projects  
+
+---
+
+## 🤝 Let’s connect
+Feel free to check out my repositories below 👇  
+I’m here to learn, practice, and improve step by step.
+
+---
+
+## ⚡ Fun fact
+Python is my main focus — I enjoy learning how things work under the hood 🐍
